@@ -1,0 +1,7 @@
+[
+ {"question": "How many days of annual and sick leave do employees get?", "ground_truth": "18 days of paid annual leave and 12 days of paid sick leave per calendar year.", "should_refuse": false},
+ {"question": "What is the reimbursement limit for WFH equipment?", "ground_truth": "USD 500 per employee every 24 months.", "should_refuse": false},
+ {"question": "What is the procedure for reporting a security incident?", "ground_truth": "Report within 1 hour by emailing security@example.com or calling extension 7777, stating what happened, when, and the affected systems.", "should_refuse": false},
+ {"question": "What does WFH-02 say about remote days per week?", "ground_truth": "Up to 3 days per week after probation, with manager approval.", "should_refuse": false},
+ {"question": "Who won the Cricket World Cup last year?", "ground_truth": "", "should_refuse": true}
+]

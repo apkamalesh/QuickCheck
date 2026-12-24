@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic-settings
+pymupdf
+chromadb
+sentence-transformers>=4.0
+rank-bm25
+langchain-text-splitters
+openai
+reportlab

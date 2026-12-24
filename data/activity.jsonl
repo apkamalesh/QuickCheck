@@ -1,0 +1,10 @@
+{"type": "question", "id": "5d6d4b480a9f4eefa22650cce1c4b50d", "time": "2026-12-23 10:28", "email": "arun@gmail.com", "question": "How many days of annual and sick leave do employees get?", "status": "cited", "top_score": 0.994, "latency_ms": 19998}
+{"type": "feedback", "id": "5d6d4b480a9f4eefa22650cce1c4b50d", "helpful": true}
+{"type": "question", "id": "c5f9cdf6c62b480da547b7b1eaf0e9f0", "time": "2026-12-23 10:39", "question": "How many days of annual and sick leave do employees get?", "status": "cited", "top_score": 0.994, "latency_ms": 24121}
+{"type": "feedback", "id": "c5f9cdf6c62b480da547b7b1eaf0e9f0", "helpful": false}
+{"type": "question", "id": "42e723c7bb7245b7b595aaebc4056fa5", "time": "2026-12-23 10:43", "question": "What is the reimbursement limit for WFH equipment?", "status": "cited", "top_score": 0.985, "latency_ms": 18726}
+{"type": "question", "id": "d652a1f0766e4e5bb232a3bc250d084f", "time": "2026-12-23 11:10", "question": "About LLM", "status": "cited", "top_score": 0.994, "latency_ms": 19291}
+{"type": "question", "id": "05ba10fdbd3848989d2db3491ab98b25", "time": "2026-12-23 13:07", "question": "List some questions to learn RAG and LLM", "status": "refused", "top_score": 0.953, "latency_ms": 26830}
+{"type": "question", "id": "4b3b97d45fd648dd8eda247888d59a5f", "time": "2026-12-23 13:15", "question": "How many days of annual and sick leave do employees get?", "status": "cited", "top_score": 0.994, "latency_ms": 22172}
+{"type": "feedback", "id": "4b3b97d45fd648dd8eda247888d59a5f", "helpful": false}
+{"type": "question", "id": "7aa2272252b24c0b99c92e4fffd5cc1b", "time": "2026-12-23 13:21", "question": "Who won the Cricket World Cup last year?", "status": "refused", "top_score": 0.0, "latency_ms": 18285}
