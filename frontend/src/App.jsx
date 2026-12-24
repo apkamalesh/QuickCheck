@@ -153,7 +153,7 @@ export default function App() {
             <span className="hidden pb-2.5 font-mono text-xs text-muted sm:block">Enter to send</span>
             <button onClick={() => send(input)} disabled={!!stage || input.trim().length < 3} className="flex items-center gap-1.5 rounded-xl bg-accent px-4 py-2 text-sm font-medium text-on"><Send className="size-4" />Send</button>
           </div>
-          <p className="mt-2 text-center text-xs text-muted">PolicyPilot is a guide, not an official decision. Confirm important matters with HR. Answers are written by {config?.provider || 'an AI service'}, which receives the matching policy text.</p>
+          <p className="mt-2 text-center text-xs text-muted">QuickCheck is a guide, not an official decision. Confirm important matters with HR. Answers are written by {config?.provider || 'an AI service'}, which receives the matching policy text.</p>
         </div>}
       </main>
 

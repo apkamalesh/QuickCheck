@@ -67,7 +67,7 @@ Observed in manual testing with the sample policies: a WFH reimbursement questio
 ## Project structure
 
 ```
-policypilot/
+QuickCheck/
 ├── backend/
 │   ├── main.py            API routes, streaming answers, feedback, insights
 │   ├── config.py          settings read from .env
@@ -93,7 +93,7 @@ policypilot/
 
 1. Install the backend packages:
 ```powershell
-cd policypilot\backend
+cd QuickCheck\backend
 python -m venv ..\.venv
 ..\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
