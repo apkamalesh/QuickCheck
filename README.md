@@ -133,7 +133,7 @@ Set these in `.env`:
 | `SECRET_KEY` | Signs login tokens, 32+ characters | (secret) |
 | `RERANK_THRESHOLD` | Minimum score to answer | `0.30` |
 | `REVIEW_DAYS` | Days before a policy is flagged for review | `365` |
-| `APP_NAME` | Name shown in the interface | `PolicyPilot` |
+| `APP_NAME` | Name shown in the interface | `QuickCheck` |
 | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | Optional Google sign-in | (secret) |
 
 Never commit `.env`. Add it to `.gitignore`, along with `.venv/`, `data/chroma/`, `data/users.json` and `data/activity.jsonl`.
