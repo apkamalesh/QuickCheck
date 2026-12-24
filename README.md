@@ -1,4 +1,4 @@
-# PolicyPilot
+# QuickCheck
 
 A company policy assistant. Employees ask questions in plain language and get a short answer with a citation to the exact policy page. Questions the policies don't cover are refused instead of guessed. HR uploads policies, reviews unanswered questions, and manages access.
 
